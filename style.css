@@ -1,0 +1,159 @@
+#a {
+  background-color: aqua;
+  height: 100vh;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#rod {
+  height: 220px;
+  width: 40px;
+  background-color: rgb(0, 0, 0);
+}
+
+#box {
+  height: 450px;
+  width: 200px;
+  background-color: rgb(0, 0, 0);
+
+  margin-top: 50px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#stop {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  z-index: 3;
+  border-radius: 50%;
+  margin-top: 40px;
+  animation-name: blink1;
+  animation-duration: 500ms;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+
+
+
+#ready {
+  height: 100px;
+  width: 100px;
+  background-color: yellow(251, 255, 5);
+  z-index: 4;
+  border-radius: 50%;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  animation-name: blink2;
+  animation-duration: 500ms;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+
+#go {
+  height: 100px;
+  width: 100px;
+  background-color: green;
+  z-index: 5;
+  border-radius: 50%;
+  animation-name: blink3;
+  animation-duration: 500ms;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+}
+
+#btn1 {
+  background-color: rgb(122, 1, 116);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  height: 30px;
+  width: 100px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+#btn2 {
+  background-color: rgb(122, 1, 116);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  height: 30px;
+  width: 100px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+#btn3 {
+  background-color: rgb(122, 1, 116);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  height: 30px;
+  width: 100px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#reset {
+  background-color: rgb(23, 11, 252);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  height: 30px;
+  width: 100px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#btndiv {
+  background-color: rgb(34, 102, 134);
+  height: 200px;
+  width: 150px;
+  position: absolute;
+  top: 180px;
+  left: 950px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+@keyframes blink1 {
+  from {
+    background-color: red;
+  }
+  to {
+    background-color: black;
+  }
+}
+
+@keyframes blink2 {
+  from {
+    background-color: yellow;
+  }
+  to {
+    background-color: black;
+  }
+}
+
+@keyframes blink3 {
+  from {
+    background-color: green;
+  }
+  to {
+    background-color: black;
+  }
+}
